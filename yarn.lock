@@ -2421,28 +2421,28 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@microsoft/api-extractor-model@npm:7.33.18":
-  version: 7.33.18
-  resolution: "@microsoft/api-extractor-model@npm:7.33.18"
+"@microsoft/api-extractor-model@npm:7.33.19":
+  version: 7.33.19
+  resolution: "@microsoft/api-extractor-model@npm:7.33.19"
   dependencies:
     "@microsoft/tsdoc": "npm:~0.17.0"
     "@microsoft/tsdoc-config": "npm:~0.18.2"
-    "@rushstack/node-core-library": "npm:5.25.4"
-  checksum: 10c0/bb7ae8c11916376e48e5db417de47320cee70b0abae8937d04007da54644f868776e00229f89bd650c53ea74aa66d3e277babbf95bfe218bbcfb15aac132ecc5
+    "@rushstack/node-core-library": "npm:5.25.5"
+  checksum: 10c0/5285763afc7788c3fe8b478e838489c73713800641f0129bd71ec6aa07a8a360f3bde0a128db1dafb4954cda15a494497115a785c8e587728d98ee2676171bd9
   languageName: node
   linkType: hard
 
 "@microsoft/api-extractor@npm:^7.60.0":
-  version: 7.61.0
-  resolution: "@microsoft/api-extractor@npm:7.61.0"
+  version: 7.61.1
+  resolution: "@microsoft/api-extractor@npm:7.61.1"
   dependencies:
-    "@microsoft/api-extractor-model": "npm:7.33.18"
+    "@microsoft/api-extractor-model": "npm:7.33.19"
     "@microsoft/tsdoc": "npm:~0.17.0"
     "@microsoft/tsdoc-config": "npm:~0.18.2"
-    "@rushstack/node-core-library": "npm:5.25.4"
+    "@rushstack/node-core-library": "npm:5.25.5"
     "@rushstack/rig-package": "npm:0.7.4"
-    "@rushstack/terminal": "npm:0.24.10"
-    "@rushstack/ts-command-line": "npm:5.3.20"
+    "@rushstack/terminal": "npm:0.24.11"
+    "@rushstack/ts-command-line": "npm:5.3.21"
     diff: "npm:~8.0.2"
     minimatch: "npm:~11.0.9"
     resolve: "npm:~1.22.1"
@@ -2451,7 +2451,7 @@ __metadata:
     typescript: "npm:6.0.3"
   bin:
     api-extractor: bin/api-extractor
-  checksum: 10c0/1a30af82c7356c9825cd1a033ffa060073631053cf8ddf415ad81c5f237f454533c2884c75903cdf960c3c5139dbcf9137edd8560f3ec043683ca11323fcbc1a
+  checksum: 10c0/174d42fdfac4a1ea4e3201a8a6b84fde3470b0fb8c6bfbdf07f91544638b97beb33805288f41d30068b3c46b1a5361237038d2794715cd64798fae1d4aac6c29
   languageName: node
   linkType: hard
 
@@ -2790,9 +2790,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rushstack/node-core-library@npm:5.25.4":
-  version: 5.25.4
-  resolution: "@rushstack/node-core-library@npm:5.25.4"
+"@rushstack/node-core-library@npm:5.25.5":
+  version: 5.25.5
+  resolution: "@rushstack/node-core-library@npm:5.25.5"
   dependencies:
     ajv: "npm:~8.20.0"
     ajv-draft-04: "npm:~1.0.0"
@@ -2807,7 +2807,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10c0/4c0b856e66c5dc8fd89aed98d7f18f7bdb28a7fa2321a6e03880273a1decfbdfbf4d903368adda3cb0b9712c007c545ca3383fb5233ed80647e84ce206ee1f36
+  checksum: 10c0/a447e44785c7466ab7d8255f169c7263228d70766cb91db9ab8f2d1a83f2a029b6534441f008f9496e8ed714db7a16d70c5534e84533af62560498a00bb0a898
   languageName: node
   linkType: hard
 
@@ -2833,11 +2833,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rushstack/terminal@npm:0.24.10":
-  version: 0.24.10
-  resolution: "@rushstack/terminal@npm:0.24.10"
+"@rushstack/terminal@npm:0.24.11":
+  version: 0.24.11
+  resolution: "@rushstack/terminal@npm:0.24.11"
   dependencies:
-    "@rushstack/node-core-library": "npm:5.25.4"
+    "@rushstack/node-core-library": "npm:5.25.5"
     "@rushstack/problem-matcher": "npm:0.2.1"
     supports-color: "npm:~8.1.1"
   peerDependencies:
@@ -2845,19 +2845,19 @@ __metadata:
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10c0/289973059e21d952e791416ce776ca42b0e73d17db567ab366243f0e957231a84c134cd15d71c38e0483ed957a5d43ee3f67112e17e1dc17efa1a52b1cbec8ba
+  checksum: 10c0/b06bf1b77f7f61e74162494e62f0877ccaf568b68a8fe1f36454a43b6a87bbc94cfcb3413c4a20d915e20a002402d281e0863e16e066b1f16938851e75897706
   languageName: node
   linkType: hard
 
-"@rushstack/ts-command-line@npm:5.3.20":
-  version: 5.3.20
-  resolution: "@rushstack/ts-command-line@npm:5.3.20"
+"@rushstack/ts-command-line@npm:5.3.21":
+  version: 5.3.21
+  resolution: "@rushstack/ts-command-line@npm:5.3.21"
   dependencies:
-    "@rushstack/terminal": "npm:0.24.10"
+    "@rushstack/terminal": "npm:0.24.11"
     "@types/argparse": "npm:1.0.38"
     argparse: "npm:~1.0.9"
     string-argv: "npm:~0.3.1"
-  checksum: 10c0/588d65a3201e2127b64b4005c15880f40c506fd822f41f489ec363ea1d214d9471492ae27800d54e833f0393ce3b6e20d9fa29af053b8fafdda5eb25fe654873
+  checksum: 10c0/2560aeb7b0e7490bdb8803328576ecc4bbea0d9a9015e5fc7007b32c1f8079cb3466094a583f1eb0b5706c9cc89afd9ff20172dc422b193e25fac787d01bc370
   languageName: node
   linkType: hard
 
