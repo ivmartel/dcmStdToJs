@@ -2421,28 +2421,28 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@microsoft/api-extractor-model@npm:7.33.19":
-  version: 7.33.19
-  resolution: "@microsoft/api-extractor-model@npm:7.33.19"
+"@microsoft/api-extractor-model@npm:7.33.20":
+  version: 7.33.20
+  resolution: "@microsoft/api-extractor-model@npm:7.33.20"
   dependencies:
     "@microsoft/tsdoc": "npm:~0.17.0"
     "@microsoft/tsdoc-config": "npm:~0.18.2"
-    "@rushstack/node-core-library": "npm:5.25.5"
-  checksum: 10c0/5285763afc7788c3fe8b478e838489c73713800641f0129bd71ec6aa07a8a360f3bde0a128db1dafb4954cda15a494497115a785c8e587728d98ee2676171bd9
+    "@rushstack/node-core-library": "npm:5.26.0"
+  checksum: 10c0/77f029a18bce58d8dc506480b5d91bd54572ecb9838dea8d5ed6253d2bf7c491ad67234a7cfdc7bfa1a54d4d04b99bdc8c6b6165d1e0b332f442d54f212789e9
   languageName: node
   linkType: hard
 
 "@microsoft/api-extractor@npm:^7.60.0":
-  version: 7.61.1
-  resolution: "@microsoft/api-extractor@npm:7.61.1"
+  version: 7.61.2
+  resolution: "@microsoft/api-extractor@npm:7.61.2"
   dependencies:
-    "@microsoft/api-extractor-model": "npm:7.33.19"
+    "@microsoft/api-extractor-model": "npm:7.33.20"
     "@microsoft/tsdoc": "npm:~0.17.0"
     "@microsoft/tsdoc-config": "npm:~0.18.2"
-    "@rushstack/node-core-library": "npm:5.25.5"
+    "@rushstack/node-core-library": "npm:5.26.0"
     "@rushstack/rig-package": "npm:0.7.4"
-    "@rushstack/terminal": "npm:0.24.11"
-    "@rushstack/ts-command-line": "npm:5.3.21"
+    "@rushstack/terminal": "npm:0.24.12"
+    "@rushstack/ts-command-line": "npm:5.3.22"
     diff: "npm:~8.0.2"
     minimatch: "npm:~11.0.9"
     resolve: "npm:~1.22.1"
@@ -2451,7 +2451,7 @@ __metadata:
     typescript: "npm:6.0.3"
   bin:
     api-extractor: bin/api-extractor
-  checksum: 10c0/174d42fdfac4a1ea4e3201a8a6b84fde3470b0fb8c6bfbdf07f91544638b97beb33805288f41d30068b3c46b1a5361237038d2794715cd64798fae1d4aac6c29
+  checksum: 10c0/54b88870dedcf20148ac01029806d6e20d57f6d5814281d190a42a21aeb7218dc69b3fb3051e9d7c52b295c40fa7afc2b3767a3900109726230fb30b32d81eae
   languageName: node
   linkType: hard
 
@@ -2790,14 +2790,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rushstack/node-core-library@npm:5.25.5":
-  version: 5.25.5
-  resolution: "@rushstack/node-core-library@npm:5.25.5"
+"@rushstack/node-core-library@npm:5.26.0":
+  version: 5.26.0
+  resolution: "@rushstack/node-core-library@npm:5.26.0"
   dependencies:
     ajv: "npm:~8.20.0"
     ajv-draft-04: "npm:~1.0.0"
     ajv-formats: "npm:~3.0.1"
-    fs-extra: "npm:~11.3.0"
     import-lazy: "npm:~4.0.0"
     jju: "npm:~1.4.0"
     resolve: "npm:~1.22.1"
@@ -2807,7 +2806,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10c0/a447e44785c7466ab7d8255f169c7263228d70766cb91db9ab8f2d1a83f2a029b6534441f008f9496e8ed714db7a16d70c5534e84533af62560498a00bb0a898
+  checksum: 10c0/4306f331b30a1a666da2733969c48e0fff19e2302e03d2d98c344963297447cbed55af17d9f4223994d0cf7e77053ffa1bd00eba20eff7285c7070dfccc6b01c
   languageName: node
   linkType: hard
 
@@ -2833,11 +2832,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rushstack/terminal@npm:0.24.11":
-  version: 0.24.11
-  resolution: "@rushstack/terminal@npm:0.24.11"
+"@rushstack/terminal@npm:0.24.12":
+  version: 0.24.12
+  resolution: "@rushstack/terminal@npm:0.24.12"
   dependencies:
-    "@rushstack/node-core-library": "npm:5.25.5"
+    "@rushstack/node-core-library": "npm:5.26.0"
     "@rushstack/problem-matcher": "npm:0.2.1"
     supports-color: "npm:~8.1.1"
   peerDependencies:
@@ -2845,19 +2844,19 @@ __metadata:
   peerDependenciesMeta:
     "@types/node":
       optional: true
-  checksum: 10c0/b06bf1b77f7f61e74162494e62f0877ccaf568b68a8fe1f36454a43b6a87bbc94cfcb3413c4a20d915e20a002402d281e0863e16e066b1f16938851e75897706
+  checksum: 10c0/fd59df1c762355476abb2b057dca8a2d63896347d70a11411c2b291461199f22cf0e7fdbb4f151cb2f7d04459c6f3ca9edae9a101ceb73883e12348c42adc7f7
   languageName: node
   linkType: hard
 
-"@rushstack/ts-command-line@npm:5.3.21":
-  version: 5.3.21
-  resolution: "@rushstack/ts-command-line@npm:5.3.21"
+"@rushstack/ts-command-line@npm:5.3.22":
+  version: 5.3.22
+  resolution: "@rushstack/ts-command-line@npm:5.3.22"
   dependencies:
-    "@rushstack/terminal": "npm:0.24.11"
+    "@rushstack/terminal": "npm:0.24.12"
     "@types/argparse": "npm:1.0.38"
     argparse: "npm:~1.0.9"
     string-argv: "npm:~0.3.1"
-  checksum: 10c0/2560aeb7b0e7490bdb8803328576ecc4bbea0d9a9015e5fc7007b32c1f8079cb3466094a583f1eb0b5706c9cc89afd9ff20172dc422b193e25fac787d01bc370
+  checksum: 10c0/e8a2433859872296d66b4806774d8eb6c84e394fe4e6a8f867dab6cf8feba31d7cbb030acc486f828bb811f928ab5eabcbdccbe2f0a238f7d0d795132ef90992
   languageName: node
   linkType: hard
 
@@ -5744,17 +5743,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fs-extra@npm:~11.3.0":
-  version: 11.3.6
-  resolution: "fs-extra@npm:11.3.6"
-  dependencies:
-    graceful-fs: "npm:^4.2.0"
-    jsonfile: "npm:^6.0.1"
-    universalify: "npm:^2.0.0"
-  checksum: 10c0/191c96bf71519fe08595f7920b6e568f6e44b48ed968624f35cb3bb7f4f9b05718b99cd6bf81938c0f7b1daa6d151383c33e0cbfdfe4d95419d7ea121de8e91a
-  languageName: node
-  linkType: hard
-
 "fs-minipass@npm:^3.0.0":
   version: 3.0.3
   resolution: "fs-minipass@npm:3.0.3"
@@ -5888,7 +5876,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"graceful-fs@npm:^4.1.2, graceful-fs@npm:^4.1.6, graceful-fs@npm:^4.1.9, graceful-fs@npm:^4.2.0, graceful-fs@npm:^4.2.11, graceful-fs@npm:^4.2.4, graceful-fs@npm:^4.2.6":
+"graceful-fs@npm:^4.1.2, graceful-fs@npm:^4.1.9, graceful-fs@npm:^4.2.11, graceful-fs@npm:^4.2.4, graceful-fs@npm:^4.2.6":
   version: 4.2.11
   resolution: "graceful-fs@npm:4.2.11"
   checksum: 10c0/386d011a553e02bc594ac2ca0bd6d9e4c22d7fa8cfbfc448a6d148c59ea881b092db9dbe3547ae4b88e55f1b01f7c4a2ecc53b310c042793e63aa44cf6c257f2
@@ -6825,19 +6813,6 @@ __metadata:
   bin:
     json5: lib/cli.js
   checksum: 10c0/5a04eed94810fa55c5ea138b2f7a5c12b97c3750bc63d11e511dcecbfef758003861522a070c2272764ee0f4e3e323862f386945aeb5b85b87ee43f084ba586c
-  languageName: node
-  linkType: hard
-
-"jsonfile@npm:^6.0.1":
-  version: 6.2.1
-  resolution: "jsonfile@npm:6.2.1"
-  dependencies:
-    graceful-fs: "npm:^4.1.6"
-    universalify: "npm:^2.0.0"
-  dependenciesMeta:
-    graceful-fs:
-      optional: true
-  checksum: 10c0/e1abf000ecee9942d4d028a8e02dc752617face227d72afd1cfb2187e2433079e625bf82b807a313689db71b6472c6b2b389a2340d2798737b1199a39631c28a
   languageName: node
   linkType: hard
 
@@ -10539,13 +10514,6 @@ __metadata:
     unist-util-is: "npm:^6.0.0"
     unist-util-visit-parents: "npm:^6.0.0"
   checksum: 10c0/a56e1bbbf63fcb55abe379e660b9a3367787e8be1e2473bdb7e86cfa6f32b6c1fa0092432d7040b8a30b2fc674bbbe024ffe6d03c3d6bf4839b064f584463a4e
-  languageName: node
-  linkType: hard
-
-"universalify@npm:^2.0.0":
-  version: 2.0.1
-  resolution: "universalify@npm:2.0.1"
-  checksum: 10c0/73e8ee3809041ca8b818efb141801a1004e3fc0002727f1531f4de613ea281b494a40909596dae4a042a4fb6cd385af5d4db2e137b1362e0e91384b828effd3a
   languageName: node
   linkType: hard
 
